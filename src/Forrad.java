@@ -4,9 +4,9 @@
 public class Forrad extends Byggnad{
     protected float forradArea;
     
-    public Forrad(int pris, String adress, String agare, float ForradArea){
+    public Forrad(int pris, String adress, String agare, float forradArea){
         super(pris, adress, agare);
-        this.forradArea = ForradArea;
+        this.forradArea = forradArea;
     }
 
     @Override
