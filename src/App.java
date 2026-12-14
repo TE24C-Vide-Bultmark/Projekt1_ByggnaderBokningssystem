@@ -24,37 +24,16 @@ public class App {
                         case "4" -> Bokningssystem.bokaGarage(byggnader);
                         default -> IO.println("Du skriv inte det du borde :'(");
                     }
-                    break;
-            
+                    case "2":
+                        Bokningssystem.listaBokningar(byggnader);
+                    case "3":
+                        String adress = IO.readln("agne adressen av den byggnad du vill avboka: ");
+                        Bokningssystem.avBoka(adress, byggnader);
+                    case "4":
+                        Bokningssystem.visaVinst(byggnader);
                 default:
-                    break;
+                    IO.println("Du skriv inte det du borde :'(");
             }
         }
     }
-
-    static int valtNummer(int min, int max, String meddelande) {
-        int val = 0;
-        boolean valSaknas = true;
-        String val_s = "saknas";
-        while (valSaknas) {
-            val_s = IO.readln(meddelande);
-            try {
-                val = Integer.parseInt(val_s);
-                valSaknas = false;
-            } catch (Exception e) {
-                IO.println("skriv med siffror");
-            }
-            if (!valSaknas) {
-                if (val < min) {
-                    valSaknas = true;
-                    IO.println("talet var för litet");
-                } else if (val > max) {
-                    valSaknas = true;
-                    IO.println("talet var för stort");
-                }
-            }
-        }
-        return val;
-    }
-
 }

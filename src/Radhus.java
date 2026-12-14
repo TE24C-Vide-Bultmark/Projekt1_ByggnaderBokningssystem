@@ -13,7 +13,7 @@ public class Radhus extends Byggnad implements PrisPerRum{
 
     @Override
     public String Tostring() {
-        return "pris: " + pris + ", adress: " + adress + ", agare: " + agare + ", antal rum: " + antalRum + ", rad: " + rad;
+        return "pris: " + pris + ", adress: " + adress + ", agare: " + agare + ", antal rum: " + antalRum + ", rad: " + rad + ", antal rum: " + antalRum + ", Pris/Rum: "+ BeraknaPrisPerRum(pris, antalRum);
     }
 
     public float BeraknaPrisPerRum(int pris, int antalRum){
