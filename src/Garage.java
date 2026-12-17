@@ -8,6 +8,6 @@ public class Garage extends Forrad{
 
     @Override
     public String Tostring() {
-        return "Pris: " + pris + ", Adress: " + adress + ", Ägare: " + agare + ", Förrådarea: " + forradArea + ", Bilarea: " + bilarea;
+        return "Pris: " + pris + "kkr , Adress: " + adress + ", Ägare: " + agare + ", Förrådarea: " + forradArea + ", Bilarea: " + bilarea;
     }
 }

@@ -11,7 +11,7 @@ public class Villa extends Byggnad implements PrisPerRum{
 
     @Override
     public String Tostring() {
-        return "pris: " + pris + ", adress: " + adress + ", agare: " + agare + ", antal rum: " + antalRum + ", Pris/Rum: "+ BeraknaPrisPerRum(pris, antalRum);
+        return "pris: " + pris + "kkr , adress: " + adress + ", agare: " + agare + ", antal rum: " + antalRum + ", Pris/Rum: "+ BeraknaPrisPerRum(pris, antalRum) + "kkr/rum";
     }
 
     public float BeraknaPrisPerRum(int pris, int antalRum){

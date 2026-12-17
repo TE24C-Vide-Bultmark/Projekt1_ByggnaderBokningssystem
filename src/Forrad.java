@@ -11,6 +11,6 @@ public class Forrad extends Byggnad{
 
     @Override
     public String Tostring() {
-        return "pris: " + pris + ", adress: " + adress + ", agare: " + agare + ", Förrådarea: " + forradArea;
+        return "pris: " + pris + "kkr , adress: " + adress + ", agare: " + agare + ", Förrådarea: " + forradArea;
     }
 }
